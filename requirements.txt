@@ -13,3 +13,4 @@ requests>=2.32.0
 lxml>=5.0.0
 
 python-dotenv>=1.0.0
+rich>=13.7.0
